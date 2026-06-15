@@ -1,0 +1,10 @@
+app
+node_modules
+.yarn
+.env
+*.app
+*.apk
+app
+package-lock.json
+reports
+yarn.lock
